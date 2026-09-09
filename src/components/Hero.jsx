@@ -22,12 +22,12 @@ const Hero = () => {
         <div className="bg-white rounded-2xl shadow-xl p-6 grid grid-cols-1 md:grid-cols-3 gap-6 divide-y md:divide-y-0 md:divide-x border border-gray-100">
           <div className="text-center pt-4 md:pt-0">
             <div className="text-blue-600 text-3xl mb-2">✈️</div>
-            <h3 className="text-3xl font-extrabold text-slate-900">120+</h3>
+            <h3 className="text-3xl font-extrabold text-slate-900">2500+</h3>
             <p className="text-sm font-semibold text-gray-500 uppercase tracking-wider mt-1">Journeys Completed</p>
           </div>
           <div className="text-center pt-4 md:pt-0">
             <div className="text-blue-600 text-3xl mb-2">👥</div>
-            <h3 className="text-3xl font-extrabold text-slate-900">85+</h3>
+            <h3 className="text-3xl font-extrabold text-slate-900">85%</h3>
             <p className="text-sm font-semibold text-gray-500 uppercase tracking-wider mt-1">Happy Travelers</p>
           </div>
           <div className="text-center pt-4 md:pt-0">
