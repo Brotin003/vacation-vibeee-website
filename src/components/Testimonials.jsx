@@ -2,7 +2,7 @@ import React from 'react';
 
 const Testimonials = () => {
   const reviews = [
-    { name: 'Rahul Mehta', text: 'Booked my entire Europe trip with Travel On Loop. Excellent service and support throughout!' },
+    { name: 'Rahul Mehta', text: 'Booked my entire trip with Vacation Vibeee. Excellent service and support throughout!' },
     { name: 'Priya Sharma', text: 'Great experience! Best prices and smooth booking process. Highly recommended.' },
     { name: 'Amit Verma', text: 'One stop solution for all my travel needs. Love the customer support!' }
   ];
