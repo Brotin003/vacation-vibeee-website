@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { signOut } from 'firebase/auth';
 import { collection, getDocs, addDoc, updateDoc, deleteDoc, doc } from 'firebase/firestore';
 import { auth, db } from '../firebase'; // Notice storage is removed
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, Link } from 'react-router-dom';
 
 const AdminDashboard = () => {
   const navigate = useNavigate();
@@ -106,15 +106,28 @@ const AdminDashboard = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-28 px-6 pb-20">
       <div className="max-w-6xl mx-auto">
+        
+        {/* --- UPDATED HEADER WITH NEW BUTTON --- */}
         <div className="flex justify-between items-center mb-8 border-b border-gray-200 pb-6">
           <div>
             <h1 className="text-3xl font-extrabold text-slate-900">Dashboard</h1>
             <p className="text-gray-500 font-medium mt-1">Manage your tour packages and content.</p>
           </div>
-          <button onClick={handleLogout} className="bg-red-50 text-red-600 px-6 py-2.5 rounded-lg font-bold hover:bg-red-100 transition">
-            Log Out
-          </button>
+          
+          <div className="flex gap-4">
+            <Link 
+              to="/admin/itinerary-builder" 
+              className="bg-orange-500 text-white px-6 py-2.5 rounded-lg font-bold hover:bg-orange-600 transition shadow-sm"
+            >
+              + Create Custom PDF
+            </Link>
+            
+            <button onClick={handleLogout} className="bg-red-50 text-red-600 px-6 py-2.5 rounded-lg font-bold hover:bg-red-100 transition">
+              Log Out
+            </button>
+          </div>
         </div>
+        {/* -------------------------------------- */}
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           {/* Form Section */}

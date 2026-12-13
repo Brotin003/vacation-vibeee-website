@@ -12,6 +12,7 @@ import PackageDetails from './pages/PackageDetails';
 import ComingSoon from './pages/ComingSoon'; // <-- Import the new page
 import AdminLogin from './pages/AdminLogin';
 import AdminDashboard from './pages/AdminDashboard';
+import ItineraryBuilder from './components/ItineraryBuilder'; // adjust path if needed
 
 const Home = () => (
   <>
@@ -39,6 +40,7 @@ function App() {
             <Route path="/blog" element={<ComingSoon />} />
             <Route path="/admin" element={<AdminLogin />} />
             <Route path="/admin/dashboard" element={<AdminDashboard />} />
+            <Route path="/admin/itinerary-builder" element={<ItineraryBuilder />} />
           </Routes>
         </main>
         <Footer />

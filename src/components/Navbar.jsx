@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import myLogo from '../assets/vacation_vibe.jpeg';
+import myLogo from '../assets/vacation_logo.jpeg';
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
